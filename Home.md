@@ -1,1 +1,1 @@
-Welcome to the Blazowapi wiki!
+Welcome to the Blazowapi wiki! :)
